@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="سورس حمزة — يوزربوت تيليجرام عربي" width="100%">
+  <img src="assets/banner.gif" alt="سورس حمزة — يوزربوت تيليجرام عربي" width="100%">
 </div>
 
 <div align="center">
